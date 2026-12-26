@@ -7,7 +7,7 @@ I no longer create new repos on github and old repos may be moved to sourcehut i
 
 ### Socials
 
-[![X](twitter.svg)](https://x.com/sketchground)   [![Linked In](linkedin.svg)](https://www.linkedin.com/in/jens-sorensen-3a954845/) [bluesky](https://bsky.app/profile/sketchground.dk)
+[![X](twitter.svg)](https://x.com/sketchground)   [![Linked In](linkedin.svg)](https://www.linkedin.com/in/jens-sorensen-3a954845/) [![bluesky](bluesky.svg)](https://bsky.app/profile/sketchground.dk)
 
 
 - 🔭 I’m currently working on ...
